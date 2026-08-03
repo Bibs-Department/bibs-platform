@@ -1,0 +1,91 @@
+/* Mobile navigation styles */
+
+@media (max-width: 768px) {
+  /* Drawer closed by default */
+  header .main-nav .top-nav {
+    display: none;
+  }
+
+  .main-nav-toggle {
+    display: flex;
+  }
+
+  /* Drawer open states (covers common class names used by existing toggle JS) */
+  header .main-nav.open .top-nav,
+  header .main-nav.is-open .top-nav,
+  header .main-nav-wrapper.open .main-nav .top-nav {
+    display: block;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  header .main-nav {
+    width: 100%;
+  }
+
+  /* Basic drawer */
+  header .main-nav .container {
+    display: block;
+    width: 100%;
+  }
+
+  header .main-nav .top-nav {
+    width: 100%;
+    padding: 0 16px;
+    margin: 0;
+    display: block; /* theme CSS bəzən flex-ə müdaxilə edir */
+  }
+
+
+  /* Ensure links stack in the same order as DOM */
+  header .top-nav > li {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  header .top-nav > li > a {
+    display: block;
+    width: 100%;
+    padding: 14px 0;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+  }
+
+  /* Make sub nav work on mobile (collapsed by default) */
+  header .sub-nav {
+    display: none;
+    width: 100%;
+  }
+
+  header .top-nav > li.open .sub-nav {
+    display: block;
+    padding-bottom: 8px;
+  }
+
+  /* Nested sub-sub lists (if any) should also stack properly */
+  header .sub-nav ul {
+    width: 100%;
+    padding-left: 0;
+    margin-left: 0;
+  }
+
+  header .sub-nav ul > li {
+    width: 100%;
+  }
+
+
+  header .sub-nav .list {
+    padding-left: 0;
+    margin-left: 0;
+    list-style: none;
+  }
+
+  header .sub-nav .list li a {
+    display: block;
+    padding: 10px 0;
+  }
+}
+
+

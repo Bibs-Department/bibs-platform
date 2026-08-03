@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  backend-api:
+    build:
+      context: ./backend-api
+      dockerfile: Dockerfile
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "5000:5000"
+    networks:
+      - bibs-network
+
+  # Gələcəkdə Admin və Store web üçün bura əlavələr edəcəyik
+  # store-web:
+  #   build: ./store-web
+  #   ...
+
+  nginx:
+    image: nginx:alpine
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./infrastructure/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./infrastructure/nginx/conf.d:/etc/nginx/conf.d:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro # SSL sertifikatları üçün
+    depends_on:
+      - backend-api
+    networks:
+      - bibs-network
+
+networks:
+  bibs-network:
+    driver: bridge

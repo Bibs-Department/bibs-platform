@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.b-lazy {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.b-lazy.b-loaded {
+  opacity: 1;
+}
+
+/* Navbar Centering Fix */
+.main-nav .container {
+  display: flex;
+  justify-content: center;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.top-nav > li {
+  display: inline-block;
+}
+
+/* Amount Badge Style for Cart */
+header .user-nav-wrapper .cart .amount {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #b59a84;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 11px;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}

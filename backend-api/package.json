@@ -1,0 +1,29 @@
+{
+  "name": "backend-api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "test": "jest --runInBand",
+    "seed:products": "node scripts/seed-products.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.1",
+    "helmet": "^8.1.0",
+    "instagram-private-api": "^1.46.1",
+    "mongoose": "^9.4.1",
+    "openai": "^6.37.0",
+    "pino": "^10.3.1",
+    "pino-http": "^11.0.0",
+    "puppeteer": "^25.0.2"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "supertest": "^7.2.2"
+  }
+}

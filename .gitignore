@@ -1,0 +1,54 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Build outputs ---
+/.next/
+/dist/
+build/
+out/
+coverage/
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# Common secret/config files
+*.pem
+*.key
+*.crt
+*.p12
+
+# --- Runtime files / PIDs ---
+*.pid
+*.pid.*
+*.pid.lock
+
+# --- Storage / uploaded assets / sessions ---
+storage/*.json
+storage/**/*.json
+
+# Specific known sensitive files
+storage/ig-cookies.json
+storage/instagram-session.json
+
+# --- Logs ---
+*.log
+
+# --- Docker / temp ---
+**/.tmp-*/
+backend-api/.tmp-*/
+
+# --- Misc ---
+*.swp
+*.swo
+*.tsbuildinfo
+

@@ -10,7 +10,7 @@ yarn-error.log*
 pnpm-debug.log*
 
 # --- Build outputs ---
-/.next/
+**/.next/
 /dist/
 build/
 out/
@@ -45,10 +45,17 @@ storage/instagram-session.json
 
 # --- Docker / temp ---
 **/.tmp-*/
-backend-api/.tmp-*/
+
+# --- Product images / static assets ---
+store-web/public/UserFiles/
+store-web/public/u/
+store-web/public/themes/
+
+# --- Test / temp scripts ---
+backend-api/test-db.js
+webhook-debug.log
 
 # --- Misc ---
 *.swp
 *.swo
 *.tsbuildinfo
-

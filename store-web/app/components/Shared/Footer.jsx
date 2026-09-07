@@ -41,7 +41,7 @@ export default function Footer() {
       </div>
       <div className="page-up"><svg className="icon"><use xlinkHref="#prev"></use></svg></div>
       <a href="https://www.hipotenus.com.tr/" target="_blank" rel="noopener noreferrer" id="hipotenus">
-        <img src="/themes/genel/images/hipotenus03c4a5.png?t=icon" width="15" height="19" alt="Hipotenüs" /> 
+        <img src="https://www.bibsazerbaijan.com/themes/genel/images/hipotenus03c4a5.png?t=icon" width="15" height="19" alt="Hipotenüs" /> 
         <span>Powered by Hipotenüs<sup>®</sup> New Generation E-Commerce Systems.</span>
       </a>
     </footer>

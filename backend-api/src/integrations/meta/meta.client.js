@@ -59,6 +59,16 @@ function normalizeDirectWebhookPayload(payload = {}) {
 }
 
 function extractWebhookEvents(payload = {}) {
+  // DEBUG: Log raw payload to file
+  try {
+    const fs = require("fs");
+    const path = require("path");
+    fs.appendFileSync(
+      path.join(__dirname, "../../../webhook-debug.log"),
+      JSON.stringify({ timestamp: new Date().toISOString(), payload }, null, 2) + "\n---\n"
+    );
+  } catch (_) {}
+
   if (!isMetaWebhookPayload(payload)) {
     return normalizeDirectWebhookPayload(payload);
   }

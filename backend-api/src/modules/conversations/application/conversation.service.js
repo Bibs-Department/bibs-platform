@@ -111,10 +111,25 @@ async function getConversationById(id) {
 }
 
 async function processInstagramWebhook(payload = {}) {
-  const events = extractWebhookEvents(payload);
+  let events = extractWebhookEvents(payload);
+
+  // Test mode: only process messages from allowed users
+  if (process.env.TEST_MODE === "true") {
+    const allowed = (process.env.TEST_MODE_ALLOWED_USERS || "").split(",").map(s => s.trim()).filter(Boolean);
+    events = events.filter(e => {
+      if (allowed.includes(e.instagramUsername) || allowed.includes(e.instagramUserId)) {
+        return true;
+      }
+      console.log(`[TEST MODE] Ignored message from ${e.instagramUsername || e.instagramUserId}`);
+      return false;
+    });
+    if (events.length === 0) {
+      return { ok: true, items: [], message: "Test mode: message from non-allowed user ignored" };
+    }
+  }
 
   if (!Array.isArray(events) || events.length === 0) {
-    throw new AppError("Webhook payload did not contain any supported Instagram message event", 400);
+    return { ok: true, items: [], message: "No supported message events in payload (read receipt or empty)" };
   }
 
   const processedItems = [];

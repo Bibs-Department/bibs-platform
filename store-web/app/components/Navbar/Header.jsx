@@ -81,7 +81,7 @@ export default function Header() {
               </div>
             </div>
             <div className="logo">
-              <Link href={`/${currentLocale}`}><img src="/UserFiles/Fotograflar/33-bibs-logo-png.png" width="240" height="80" alt="BIBS AZERBAIJAN" /></Link>
+              <Link href={`/${currentLocale}`}><img src="https://www.bibsazerbaijan.com/UserFiles/Fotograflar/33-bibs-logo-png.png" width="240" height="80" alt="BIBS AZERBAIJAN" /></Link>
             </div>
             <div className="user-nav-wrapper">
               <div className="search dropdown item">

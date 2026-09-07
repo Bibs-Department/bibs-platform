@@ -12,7 +12,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{
           __html: `
             var TemaCevirileri = '{"Toplam":"ümumi","Adet":"ədəd","Sil":"sil","AlisveriseDevamEt":"Alış-verişə davam edin","SiparisiTamamla":"Sifarişi Yekunlaşdır","SepetinizBos":"Səbətdə məhsul yoxdur.","EbultenOnayla":"Lütfen e-bülten aboneliğinizi onaylayınız"}';
-            var turl = '/themes/bibazerbaijan';
+            var turl = 'https://www.bibsazerbaijan.com/themes/bibazerbaijan';
             var FiltreOtomatikCalistir = 1;
             var HataMesaji = 2;
             TemaCevirileri = (TemaCevirileri && TemaCevirileri != undefined ? JSON.parse(TemaCevirileri) : {});
@@ -23,13 +23,13 @@ export default function HomePage() {
         <div className="slider mobile">
           <div className="item">
             <Link href="/egitici-oyuncaklar" className="lazy loading">
-              <img src="/themes/bibazerbaijan/images/mobileslider-placeholder.gif" data-src="/UserFiles/Fotograflar/277-a5.jpg" className="b-lazy" width="460" height="620" alt="Slider 1" />
+              <img src="https://www.bibsazerbaijan.com/themes/bibazerbaijan/images/mobileslider-placeholder.gif" data-src="https://www.bibsazerbaijan.com/UserFiles/Fotograflar/277-a5.jpg" className="b-lazy" width="460" height="620" alt="Slider 1" />
               <div className="desc hide"><div><div className="title"></div><div className="summary"></div></div></div>
             </Link>
           </div>
           <div className="item">
             <Link href="/egitici-oyuncaklar" className="lazy loading">
-              <img src="/themes/bibazerbaijan/images/mobileslider-placeholder.gif" data-src="/UserFiles/Fotograflar/273-a1.jpg" className="b-lazy" width="460" height="620" alt="Slider 2" />
+              <img src="https://www.bibsazerbaijan.com/themes/bibazerbaijan/images/mobileslider-placeholder.gif" data-src="https://www.bibsazerbaijan.com/UserFiles/Fotograflar/273-a1.jpg" className="b-lazy" width="460" height="620" alt="Slider 2" />
               <div className="desc hide"><div><div className="title"></div><div className="summary"></div></div></div>
             </Link>
           </div>
@@ -37,13 +37,13 @@ export default function HomePage() {
         <div className="slider desktop">
           <div className="item">
             <Link href="/colour-olcu-1-0" className="lazy loading">
-              <img src="/themes/bibazerbaijan/images/slider-placeholder.gif" data-src="/UserFiles/Fotograflar/thumbs/1651-st.jpg" className="b-lazy" width="460" height="171" alt="Slider Desktop 1" />
+              <img src="https://www.bibsazerbaijan.com/themes/bibazerbaijan/images/slider-placeholder.gif" data-src="https://www.bibsazerbaijan.com/UserFiles/Fotograflar/thumbs/1651-st.jpg" className="b-lazy" width="460" height="171" alt="Slider Desktop 1" />
               <div className="desc hide"><div><div className="title"> </div><div className="summary"><h3> </h3></div></div></div>
             </Link>
           </div>
           <div className="item">
             <Link href="/colour-olcu-1-0" className="lazy loading">
-              <img src="/themes/bibazerbaijan/images/slider-placeholder.gif" data-src="/UserFiles/Fotograflar/thumbs/1195-bibs-x-liberty-2.png" className="b-lazy" width="460" height="171" alt="Slider Desktop 2" />
+              <img src="https://www.bibsazerbaijan.com/themes/bibazerbaijan/images/slider-placeholder.gif" data-src="https://www.bibsazerbaijan.com/UserFiles/Fotograflar/thumbs/1195-bibs-x-liberty-2.png" className="b-lazy" width="460" height="171" alt="Slider Desktop 2" />
               <div className="desc hide"><div><div className="title"> </div><div className="summary"><h3> </h3></div></div></div>
             </Link>
           </div>
@@ -51,7 +51,7 @@ export default function HomePage() {
         <div className="shopping-info">
           <div className="item">
             <a href="javascript:void(0);">
-              <div className="icon"><img src="/UserFiles/Fotograflar/16-ucretsiz-kargo.png" width="45" height="45" alt="Çatdırılma Xidməti" /></div>
+              <div className="icon"><img src="https://www.bibsazerbaijan.com/UserFiles/Fotograflar/16-ucretsiz-kargo.png" width="45" height="45" alt="Çatdırılma Xidməti" /></div>
               <div className="text">
                 <div className="title">Çatdırılma Xidməti</div>
                 <div className="desc"></div>
@@ -63,7 +63,7 @@ export default function HomePage() {
           <div className="image">
             <Link href="/oyuncaklar" className="banner">
               <div className="lazy loading">
-                <img src="/themes/bibazerbaijan/images/banner01-placeholder.gif" data-src="/UserFiles/Fotograflar/thumbs/43-sd.jpg" className="b-lazy" width="450" height="518" alt="Banner Image" />
+                <img src="https://www.bibsazerbaijan.com/themes/bibazerbaijan/images/banner01-placeholder.gif" data-src="https://www.bibsazerbaijan.com/UserFiles/Fotograflar/thumbs/43-sd.jpg" className="b-lazy" width="450" height="518" alt="Banner Image" />
               </div>
             </Link>
           </div>
@@ -98,7 +98,7 @@ export default function HomePage() {
               <div className="product-item">
                 <div className="image">
                   <Link href={prod.url} className="image-inner">
-                    <div className="lazy loading"><img src="/themes/cdn/images/hipotenus/placeholder.gif" data-src={prod.img} width="416" height="480" className="b-lazy" alt={prod.name} /></div>
+                    <div className="lazy loading"><img src="https://www.bibsazerbaijan.com/themes/cdn/images/hipotenus/placeholder.gif" data-src={prod.img} width="416" height="480" className="b-lazy" alt={prod.name} /></div>
                   </Link>
                   <ul className="buttons">
                     <li className="add-to-fav"><button className="FavoriEkleSilButton" data-param="FavorilereEkle" data-type="" data-urun-id={prod.id}><svg><use xlinkHref="#like"></use></svg></button></li>
@@ -141,7 +141,7 @@ export default function HomePage() {
               <div className="col-xs-6 col-sm-6 col-md-3 col-lg-3" key={idx}>
                 <Link href={banner.href} className="banner02">
                   <div className="image">
-                    <div className="lazy loading"><img src="/themes/bibazerbaijan/images/banner02-placeholder.gif" data-src={banner.img} className="b-lazy" width="327" height="235" alt={banner.title} /></div>
+                    <div className="lazy loading"><img src="https://www.bibsazerbaijan.com/themes/bibazerbaijan/images/banner02-placeholder.gif" data-src={banner.img} className="b-lazy" width="327" height="235" alt={banner.title} /></div>
                   </div>
                   <div className="detail hide">
                     <h3>{banner.title}</h3>
@@ -155,7 +155,7 @@ export default function HomePage() {
         </div>
       </div>
       <Footer />
-      <Script src="/themes/bibazerbaijan/js/theme-home.min2d38.js?v=52117" strategy="lazyOnload" />
+      <Script src="https://www.bibsazerbaijan.com/themes/bibazerbaijan/js/theme-home.min.js?v=53942" strategy="lazyOnload" />
     </>
   );
 }
